@@ -1,0 +1,41 @@
+Product_ID,Category,Unit_Cost_INR,Lead_Time_Days,Ordering_Cost_INR,Holding_Cost_Pct,Supplier_ID,Data_Type
+P01,Prepared Dishes,53,5,2900,20,S05,Simulated
+P02,Milk Products,314,12,1800,20,S07,Simulated
+P03,Confectionery,268,11,1100,20,S07,Simulated
+P04,Beverages,186,7,2700,20,S05,Simulated
+P05,Prepared Dishes,184,4,2200,20,S09,Simulated
+P06,Milk Products,346,14,2400,20,S06,Simulated
+P07,Confectionery,52,8,1000,20,S01,Simulated
+P08,Beverages,284,13,1500,20,S08,Simulated
+P09,Prepared Dishes,96,11,2500,20,S06,Simulated
+P10,Milk Products,55,12,2700,20,S07,Simulated
+P11,Confectionery,220,12,1800,20,S06,Simulated
+P12,Beverages,390,6,2600,20,S06,Simulated
+P13,Prepared Dishes,299,8,2700,20,S01,Simulated
+P14,Milk Products,309,9,1600,20,S06,Simulated
+P15,Confectionery,292,9,2800,20,S08,Simulated
+P16,Beverages,318,4,1400,20,S04,Simulated
+P17,Prepared Dishes,215,10,1300,20,S07,Simulated
+P18,Milk Products,68,5,2300,20,S01,Simulated
+P19,Confectionery,339,12,2200,20,S04,Simulated
+P20,Beverages,191,11,1100,20,S05,Simulated
+P21,Prepared Dishes,210,14,2700,20,S10,Simulated
+P22,Milk Products,160,12,1200,20,S03,Simulated
+P23,Confectionery,89,8,2600,20,S03,Simulated
+P24,Beverages,372,14,800,20,S05,Simulated
+P25,Prepared Dishes,316,8,2600,20,S10,Simulated
+P26,Milk Products,264,7,2600,20,S09,Simulated
+P27,Confectionery,172,13,2500,20,S01,Simulated
+P28,Beverages,332,8,2300,20,S03,Simulated
+P29,Prepared Dishes,227,4,1800,20,S09,Simulated
+P30,Milk Products,188,9,2400,20,S01,Simulated
+P31,Confectionery,191,12,1400,20,S09,Simulated
+P32,Beverages,106,6,2500,20,S03,Simulated
+P33,Prepared Dishes,55,9,2000,20,S10,Simulated
+P34,Milk Products,230,5,1800,20,S03,Simulated
+P35,Confectionery,357,11,1900,20,S05,Simulated
+P36,Beverages,44,9,2100,20,S07,Simulated
+P37,Prepared Dishes,346,7,800,20,S02,Simulated
+P38,Milk Products,334,6,1100,20,S06,Simulated
+P39,Confectionery,125,10,1300,20,S06,Simulated
+P40,Beverages,260,11,1000,20,S08,Simulated
