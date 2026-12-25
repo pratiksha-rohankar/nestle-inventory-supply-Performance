@@ -3,7 +3,7 @@
 
 **Operations Management academic project using simulated data. These are not actual Nestlé India figures, and the project is not affiliated with Nestlé.**
 
-![Dashboard](dashboard.png)
+![Dashboard](Nestle_Dashboard.pbix)
 
 ## Operations Problem
 - Which products need the closest inventory control?
